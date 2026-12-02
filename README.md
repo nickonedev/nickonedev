@@ -10,30 +10,21 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 
 ## 🧰 Tecnologías
 
-### Lenguajes
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py&perline=3&theme=dark" alt="JavaScript, TypeScript y Python" />
-</p>
-<p align="center"><sub>También trabajo con SQL</sub></p>
-
-### Backend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django&perline=5&theme=dark" alt="Node.js, Express, NestJS, FastAPI y Django" />
-</p>
-
-### Frontend
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,svelte,astro,tailwind&perline=4&theme=dark" alt="React, Svelte, Astro y Tailwind CSS" />
-</p>
-
-### Bases de datos
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=4&theme=dark" alt="PostgreSQL, MySQL, MongoDB y Redis" />
-</p>
-
-### Herramientas
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&perline=5&theme=dark" alt="Git, GitHub, Docker, Postman y Linux" />
+  <strong>Lenguajes</strong> ·
+  <img height="28" src="https://skillicons.dev/icons?i=js,ts,py&perline=3&theme=dark" alt="JavaScript, TypeScript y Python" />
+  <br>
+  <strong>Backend</strong> ·
+  <img height="28" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django&perline=5&theme=dark" alt="Node.js, Express, NestJS, FastAPI y Django" />
+  <br>
+  <strong>Frontend</strong> ·
+  <img height="28" src="https://skillicons.dev/icons?i=react,svelte,astro,tailwind&perline=4&theme=dark" alt="React, Svelte, Astro y Tailwind CSS" />
+  <br>
+  <strong>Bases de datos</strong> ·
+  <img height="28" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=4&theme=dark" alt="PostgreSQL, MySQL, MongoDB y Redis" />
+  <br>
+  <strong>Herramientas</strong> ·
+  <img height="28" src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&perline=5&theme=dark" alt="Git, GitHub, Docker, Postman y Linux" />
 </p>
 
 ## 📊 GitHub Stats
