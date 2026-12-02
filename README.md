@@ -30,13 +30,6 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
   <img height="30" src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&theme=dark" alt="Git, GitHub, Docker, Postman y Linux">
 </p>
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nickonedev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickonedev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
-</p>
-
 ---
 
 ## 🤝 Conectemos
