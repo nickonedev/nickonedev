@@ -45,19 +45,6 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
----
-
-## 💻 Proyectos destacados
-
-- [Blogging Platform API](https://github.com/nick-0037/Blogging-platform-api)
-- [E-commerce API](https://github.com/nick-0037/e-commerce-api)
-- [Todo List API](https://github.com/nick-0037/Todo-list-api)
-- [Task API](https://github.com/nick-0037/task-api)
-- [Expense Tracker API](https://github.com/nick-0037/Expense-tracker-api)
-- [URL Shortener API](https://github.com/nick-0037/url-shortener-api)
-
----
-
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nick-0037&show_icons=true&theme=tokyonight&hide_border=true)
