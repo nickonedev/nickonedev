@@ -1,3 +1,5 @@
+<div align="center">
+
 # ¡Hola! 👋 Soy Nick
 
 ### Backend Developer | Node.js · TypeScript · Python
@@ -56,3 +58,5 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 ## 🤝 Conectemos
 
 ¿Tienes una idea, proyecto o propuesta de colaboración? ¡Hablemos!
+
+</div>
