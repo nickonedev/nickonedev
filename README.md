@@ -30,10 +30,4 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
   <img height="30" src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&theme=dark" alt="Git, GitHub, Docker, Postman y Linux">
 </p>
 
----
-
-## 🤝 Conectemos
-
-¿Tienes una idea, proyecto o propuesta de colaboración? ¡Hablemos!
-
 </div>
