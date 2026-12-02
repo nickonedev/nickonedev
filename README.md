@@ -8,8 +8,6 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 
 ---
 
-## 🧰 Tecnologías
-
 <p align="center">
   <strong>Lenguajes</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Backend</strong>&emsp;&emsp;&emsp;&emsp;
   <br><br>
