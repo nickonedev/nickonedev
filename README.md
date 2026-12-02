@@ -11,14 +11,14 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 ## 🧰 Tecnologías
 
 <p align="center">
-  <strong>Lenguajes</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Backend</strong>
+  <strong>Lenguajes</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Backend</strong>&emsp;&emsp;
   <br><br>
   <img height="30" src="https://skillicons.dev/icons?i=js,ts,py&theme=dark" alt="JavaScript, TypeScript y Python">&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
   <img height="30" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django&theme=dark" alt="Node.js, Express, NestJS, FastAPI y Django">
 </p>
 
 <p align="center">
-  &emsp;&emsp;<strong>Frontend</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Bases de datos</strong>
+  &emsp;&emsp;&emsp;<strong>Frontend</strong>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<strong>Bases de datos</strong>
   <br><br>
   <img height="30" src="https://skillicons.dev/icons?i=react,svelte,astro,tailwind&theme=dark" alt="React, Svelte, Astro y Tailwind CSS">&emsp;&emsp;&emsp;&emsp;&emsp;
   <img height="30" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB y Redis">
