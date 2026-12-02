@@ -10,28 +10,41 @@ Me gusta construir aplicaciones, desarrollar APIs y crear soluciones que resuelv
 
 ## 🧰 Tecnologías
 
-<p align="center">
-  <strong>Lenguajes</strong> ·
-  <img height="28" src="https://skillicons.dev/icons?i=js,ts,py&perline=3&theme=dark" alt="JavaScript, TypeScript y Python" />
-  <br>
-  <strong>Backend</strong> ·
-  <img height="28" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django&perline=5&theme=dark" alt="Node.js, Express, NestJS, FastAPI y Django" />
-  <br>
-  <strong>Frontend</strong> ·
-  <img height="28" src="https://skillicons.dev/icons?i=react,svelte,astro,tailwind&perline=4&theme=dark" alt="React, Svelte, Astro y Tailwind CSS" />
-  <br>
-  <strong>Bases de datos</strong> ·
-  <img height="28" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&perline=4&theme=dark" alt="PostgreSQL, MySQL, MongoDB y Redis" />
-  <br>
-  <strong>Herramientas</strong> ·
-  <img height="28" src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&perline=5&theme=dark" alt="Git, GitHub, Docker, Postman y Linux" />
-</p>
+<table align="center" border="0" cellpadding="8" cellspacing="0">
+  <tr>
+    <td align="center" width="50%">
+      <strong>Lenguajes</strong><br>
+      <img height="30" src="https://skillicons.dev/icons?i=js,ts,py&theme=dark" alt="JavaScript, TypeScript y Python">
+    </td>
+    <td align="center" width="50%">
+      <strong>Backend</strong><br>
+      <img height="30" src="https://skillicons.dev/icons?i=nodejs,express,nestjs,fastapi,django&theme=dark" alt="Node.js, Express, NestJS, FastAPI y Django">
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Frontend</strong><br>
+      <img height="30" src="https://skillicons.dev/icons?i=react,svelte,astro,tailwind&theme=dark" alt="React, Svelte, Astro y Tailwind CSS">
+    </td>
+    <td align="center">
+      <strong>Bases de datos</strong><br>
+      <img height="30" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="PostgreSQL, MySQL, MongoDB y Redis">
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <strong>Herramientas</strong><br>
+      <img height="30" src="https://skillicons.dev/icons?i=git,github,docker,postman,linux&theme=dark" alt="Git, GitHub, Docker, Postman y Linux">
+    </td>
+  </tr>
+</table>
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nick-0037&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nick-0037&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nickonedev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nickonedev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages">
+</p>
 
 ---
 
